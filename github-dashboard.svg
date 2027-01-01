@@ -4,7 +4,7 @@
 </style>
 <rect width="1000" height="660" fill="#ffffff"/>
 <text class="f" style="animation-delay:0.00s" x="40" y="52" font-size="24" font-weight="700" fill="#111111" text-anchor="start">GitHub activity</text>
-<text class="f" style="animation-delay:0.10s" x="40" y="74" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">2026-01-01 to 2026-12-31</text>
+<text class="f" style="animation-delay:0.10s" x="40" y="74" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">2026-01-02 to 2027-01-01</text>
 <text class="f" style="animation-delay:0.15s" x="40" y="134" font-size="36" font-weight="700" fill="#111111" text-anchor="start">375</text>
 <text class="f" style="animation-delay:0.25s" x="40" y="156" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">contributions</text>
 <text class="f" style="animation-delay:0.27s" x="275" y="134" font-size="36" font-weight="700" fill="#111111" text-anchor="start">350</text>
@@ -14,7 +14,6 @@
 <text class="f" style="animation-delay:0.51s" x="745" y="134" font-size="36" font-weight="700" fill="#111111" text-anchor="start">85</text>
 <text class="f" style="animation-delay:0.61s" x="745" y="156" font-size="12" font-weight="400" fill="#6b7280" text-anchor="start">active days</text>
 <text class="f" style="animation-delay:0.50s" x="40" y="206" font-size="14" font-weight="700" fill="#111111" text-anchor="start">Contribution calendar</text>
-<rect class="c" style="animation-delay:0.600s" x="76" y="308" width="14" height="14" fill="#eef1f6"><title>0 on 2026-01-01</title></rect>
 <rect class="c" style="animation-delay:0.600s" x="76" y="325" width="14" height="14" fill="#eef1f6"><title>0 on 2026-01-02</title></rect>
 <rect class="c" style="animation-delay:0.600s" x="76" y="342" width="14" height="14" fill="#eef1f6"><title>0 on 2026-01-03</title></rect>
 <text class="f" style="animation-delay:0.60s" x="76" y="232" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Jan</text>
@@ -391,6 +390,7 @@
 <rect class="c" style="animation-delay:1.536s" x="960" y="274" width="14" height="14" fill="#c6dafc"><title>1 on 2026-12-29</title></rect>
 <rect class="c" style="animation-delay:1.536s" x="960" y="291" width="14" height="14" fill="#eef1f6"><title>0 on 2026-12-30</title></rect>
 <rect class="c" style="animation-delay:1.536s" x="960" y="308" width="14" height="14" fill="#eef1f6"><title>0 on 2026-12-31</title></rect>
+<rect class="c" style="animation-delay:1.536s" x="960" y="325" width="14" height="14" fill="#eef1f6"><title>0 on 2027-01-01</title></rect>
 <text class="f" style="animation-delay:0.60s" x="40" y="268" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Mon</text>
 <text class="f" style="animation-delay:0.60s" x="40" y="302" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Wed</text>
 <text class="f" style="animation-delay:0.60s" x="40" y="336" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">Fri</text>
@@ -409,38 +409,40 @@
 <text class="f" style="animation-delay:1.50s" x="690" y="430" font-size="14" font-weight="700" fill="#111111" text-anchor="start">Weekday pulse</text>
 <text class="f" style="animation-delay:1.60s" x="690" y="447" font-size="11" font-weight="400" fill="#6b7280" text-anchor="start">contributions by day of week</text>
 <line class="f" style="animation-delay:1.70s" x1="40" y1="590" x2="310" y2="590" stroke="#e5e7eb"/>
-<text class="f" style="animation-delay:2.20s" x="51.2" y="585.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">0</text>
-<text class="f" style="animation-delay:1.70s" x="51.2" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">J</text>
-<text class="f" style="animation-delay:2.26s" x="73.8" y="585.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">0</text>
-<text class="f" style="animation-delay:1.70s" x="73.8" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">F</text>
-<text class="f" style="animation-delay:2.32s" x="96.2" y="585.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">0</text>
-<text class="f" style="animation-delay:1.70s" x="96.2" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">M</text>
-<rect class="bv" style="animation-delay:1.88s" x="111.8" y="570.9" width="13.9" height="19.1" fill="#2f6fe4"/>
-<text class="f" style="animation-delay:2.38s" x="118.8" y="565.9" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">22</text>
-<text class="f" style="animation-delay:1.70s" x="118.8" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">A</text>
-<rect class="bv" style="animation-delay:1.94s" x="134.3" y="490.0" width="13.9" height="100.0" fill="#0b3d91"/>
-<text class="f" style="animation-delay:2.44s" x="141.2" y="485.0" font-size="10" font-weight="700" fill="#111111" text-anchor="middle">115</text>
-<text class="f" style="animation-delay:1.70s" x="141.2" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">M</text>
-<text class="f" style="animation-delay:2.50s" x="163.8" y="585.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">0</text>
-<text class="f" style="animation-delay:1.70s" x="163.8" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">J</text>
-<rect class="bv" style="animation-delay:2.06s" x="179.3" y="571.7" width="13.9" height="18.3" fill="#2f6fe4"/>
-<text class="f" style="animation-delay:2.56s" x="186.2" y="566.7" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">21</text>
-<text class="f" style="animation-delay:1.70s" x="186.2" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">J</text>
-<rect class="bv" style="animation-delay:2.12s" x="201.8" y="572.6" width="13.9" height="17.4" fill="#2f6fe4"/>
-<text class="f" style="animation-delay:2.62s" x="208.8" y="567.6" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">20</text>
-<text class="f" style="animation-delay:1.70s" x="208.8" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">A</text>
-<rect class="bv" style="animation-delay:2.18s" x="224.3" y="575.2" width="13.9" height="14.8" fill="#2f6fe4"/>
-<text class="f" style="animation-delay:2.68s" x="231.2" y="570.2" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">17</text>
-<text class="f" style="animation-delay:1.70s" x="231.2" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">S</text>
-<rect class="bv" style="animation-delay:2.24s" x="246.8" y="576.1" width="13.9" height="13.9" fill="#2f6fe4"/>
-<text class="f" style="animation-delay:2.74s" x="253.8" y="571.1" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">16</text>
-<text class="f" style="animation-delay:1.70s" x="253.8" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">O</text>
-<rect class="bv" style="animation-delay:2.30s" x="269.3" y="533.5" width="13.9" height="56.5" fill="#2f6fe4"/>
-<text class="f" style="animation-delay:2.80s" x="276.2" y="528.5" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">65</text>
-<text class="f" style="animation-delay:1.70s" x="276.2" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">N</text>
-<rect class="bv" style="animation-delay:2.36s" x="291.8" y="503.9" width="13.9" height="86.1" fill="#2f6fe4"/>
-<text class="f" style="animation-delay:2.86s" x="298.8" y="498.9" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">99</text>
-<text class="f" style="animation-delay:1.70s" x="298.8" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">D</text>
+<text class="f" style="animation-delay:2.20s" x="50.4" y="585.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">0</text>
+<text class="f" style="animation-delay:1.70s" x="50.4" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">J</text>
+<text class="f" style="animation-delay:2.26s" x="71.2" y="585.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">0</text>
+<text class="f" style="animation-delay:1.70s" x="71.2" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">F</text>
+<text class="f" style="animation-delay:2.32s" x="91.9" y="585.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">0</text>
+<text class="f" style="animation-delay:1.70s" x="91.9" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">M</text>
+<rect class="bv" style="animation-delay:1.88s" x="106.3" y="570.9" width="12.9" height="19.1" fill="#2f6fe4"/>
+<text class="f" style="animation-delay:2.38s" x="112.7" y="565.9" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">22</text>
+<text class="f" style="animation-delay:1.70s" x="112.7" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">A</text>
+<rect class="bv" style="animation-delay:1.94s" x="127.0" y="490.0" width="12.9" height="100.0" fill="#0b3d91"/>
+<text class="f" style="animation-delay:2.44s" x="133.5" y="485.0" font-size="10" font-weight="700" fill="#111111" text-anchor="middle">115</text>
+<text class="f" style="animation-delay:1.70s" x="133.5" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">M</text>
+<text class="f" style="animation-delay:2.50s" x="154.2" y="585.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">0</text>
+<text class="f" style="animation-delay:1.70s" x="154.2" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">J</text>
+<rect class="bv" style="animation-delay:2.06s" x="168.6" y="571.7" width="12.9" height="18.3" fill="#2f6fe4"/>
+<text class="f" style="animation-delay:2.56s" x="175.0" y="566.7" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">21</text>
+<text class="f" style="animation-delay:1.70s" x="175.0" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">J</text>
+<rect class="bv" style="animation-delay:2.12s" x="189.3" y="572.6" width="12.9" height="17.4" fill="#2f6fe4"/>
+<text class="f" style="animation-delay:2.62s" x="195.8" y="567.6" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">20</text>
+<text class="f" style="animation-delay:1.70s" x="195.8" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">A</text>
+<rect class="bv" style="animation-delay:2.18s" x="210.1" y="575.2" width="12.9" height="14.8" fill="#2f6fe4"/>
+<text class="f" style="animation-delay:2.68s" x="216.5" y="570.2" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">17</text>
+<text class="f" style="animation-delay:1.70s" x="216.5" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">S</text>
+<rect class="bv" style="animation-delay:2.24s" x="230.9" y="576.1" width="12.9" height="13.9" fill="#2f6fe4"/>
+<text class="f" style="animation-delay:2.74s" x="237.3" y="571.1" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">16</text>
+<text class="f" style="animation-delay:1.70s" x="237.3" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">O</text>
+<rect class="bv" style="animation-delay:2.30s" x="251.6" y="533.5" width="12.9" height="56.5" fill="#2f6fe4"/>
+<text class="f" style="animation-delay:2.80s" x="258.1" y="528.5" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">65</text>
+<text class="f" style="animation-delay:1.70s" x="258.1" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">N</text>
+<rect class="bv" style="animation-delay:2.36s" x="272.4" y="503.9" width="12.9" height="86.1" fill="#2f6fe4"/>
+<text class="f" style="animation-delay:2.86s" x="278.8" y="498.9" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">99</text>
+<text class="f" style="animation-delay:1.70s" x="278.8" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">D</text>
+<text class="f" style="animation-delay:2.92s" x="299.6" y="585.0" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">0</text>
+<text class="f" style="animation-delay:1.70s" x="299.6" y="605" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">J</text>
 <line class="f" style="animation-delay:1.90s" x1="690" y1="590" x2="960" y2="590" stroke="#e5e7eb"/>
 <rect class="bv" style="animation-delay:1.90s" x="697.3" y="514.7" width="23.9" height="75.3" fill="#2f6fe4"/>
 <text class="f" style="animation-delay:2.40s" x="709.3" y="509.7" font-size="10" font-weight="400" fill="#6b7280" text-anchor="middle">64</text>
